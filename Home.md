@@ -5,7 +5,11 @@ This wiki is a living resource for lab members. We're continuously adding and up
 If you are new to the lab, please start by reading the [lab manual](https://docs.google.com/document/d/1rWwJRB855oqL6u8jOkLe4WsO6KD6XsugSI9ynBSBg9o/edit?usp=sharing) for onboarding steps and policies and procedures. 
 
 ## Quick Navigation
-Getting started - Onboarding steps for new lab members
-Study Protocols - Guidelines for conducting in-person and remote experiments
-Templates & Materials - Consent forms, recruitment flyers, and standard documents
-Code & Analysis - Programming resources for analysis pipelines
+
+### Getting started - Onboarding steps for new lab members
+
+### Study Protocols - Guidelines for conducting in-person and remote experiments
+
+### Templates & Materials - Consent forms, recruitment flyers, and standard documents
+
+### Code & Analysis - Programming resources for analysis pipelines
