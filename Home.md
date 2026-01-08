@@ -1,4 +1,4 @@
-# Welcome to the How We Learn Lab!
+# Welcome to the How We Learn Lab Wiki!
 
 This wiki is a living resource for lab members. We're continuously adding and updating content based on the lab's evolving needs. If you have ideas for new sections or improvements, please share them with the group at a meeting or over slack. 
 
